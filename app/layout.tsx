@@ -4,11 +4,11 @@ import "./globals.css"
 
 export const metadata: Metadata = {
 	title: {
-		default: "Cadena - Airbnb | Gestão de Imóveis",
-		template: "%s | Cadena - Airbnb"
+		default: "Airbnb Host Manager | Gestão de Imóveis",
+		template: "%s | Airbnb Host Manager"
 	},
 	description:
-		"Importe seus anúncios do Airbnb para o Cadena - Airbnb. Fale diretamente com os hóspedes, evite taxas e tenha controle sobre sua operação — tudo sem perder o controle dos seus dados.",
+		"Importe seus anúncios do Airbnb para o Airbnb Host Manager. Fale diretamente com os hóspedes, evite taxas e tenha controle sobre sua operação — tudo sem perder o controle dos seus dados.",
 	keywords: [
 		"property management",
 		"vacation rentals",
@@ -19,24 +19,24 @@ export const metadata: Metadata = {
 	],
 	authors: [
 		{
-			name: "Cadena - Airbnb"
+			name: "Airbnb Host Manager"
 		}
 	],
-	creator: "Cadena - Airbnb",
+	creator: "Airbnb Host Manager",
 	openGraph: {
 		type: "website",
 		locale: "pt_BR",
 		url: "https://cadena-airbnb.vercel.app",
-		title: "Cadena - Airbnb | Gestão de Imóveis",
+		title: "Airbnb Host Manager | Gestão de Imóveis",
 		description:
-			"Importe seus anúncios do Airbnb para o Cadena - Airbnb. Fale diretamente com guests, avoid fees, and take control of your rental business.",
-		siteName: "Cadena - Airbnb",
+			"Importe seus anúncios do Airbnb para o Airbnb Host Manager. Fale diretamente com guests, avoid fees, and take control of your rental business.",
+		siteName: "Airbnb Host Manager",
 		images: [
 			{
 				url: "/opengraph.jpg",
 				width: 1200,
 				height: 630,
-				alt: "Cadena - Airbnb | Gestão de Imóveis"
+				alt: "Airbnb Host Manager | Gestão de Imóveis"
 			}
 		]
 	},
@@ -47,9 +47,9 @@ export const metadata: Metadata = {
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Cadena - Airbnb | Gestão de Imóveis",
+		title: "Airbnb Host Manager | Gestão de Imóveis",
 		description:
-			"Importe seus anúncios do Airbnb para o Cadena - Airbnb. Fale diretamente com guests, avoid fees, and take control of your rental business.",
+			"Importe seus anúncios do Airbnb para o Airbnb Host Manager. Fale diretamente com guests, avoid fees, and take control of your rental business.",
 		images: ["/opengraph.jpg"]
 	},
 	icons: [
@@ -73,7 +73,7 @@ export default function RootLayout({
 					<link rel="stylesheet" href="https://use.typekit.net/gnn8txw.css" />
 				</head>
 				<body>
-					<script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem("cadena-theme");document.documentElement.classList.toggle("dark",t==="dark"||(t!=="light"&&window.matchMedia("(prefers-color-scheme: dark)").matches))}catch(e){}})();` }} />
+					<script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem("airbnb-theme");document.documentElement.classList.toggle("dark",t==="dark"||(t!=="light"&&window.matchMedia("(prefers-color-scheme: dark)").matches))}catch(e){}})();` }} />
 					{children}
 					<Toaster />
 				</body>
