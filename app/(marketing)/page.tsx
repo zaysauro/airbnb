@@ -33,7 +33,7 @@ export default async function MarketingPage() {
 								<span className="text-primary">Seus relacionamentos.</span>
 							</h1>
 							<p className="mt-6 text-xl text-gray-600">
-								Importe seus anúncios do Airbnb para o Cadena - Airbnb. Fale diretamente com
+								Importe seus anúncios do Airbnb para o Airbnb Host Manager. Fale diretamente com
 								os hóspedes, evite taxas e tenha controle sobre sua operação — tudo
 								sem perder o controle dos seus dados.
 							</p>
@@ -132,7 +132,7 @@ export default async function MarketingPage() {
 										Hospede e personalize
 									</h3>
 									<p className="mt-2 text-gray-600">
-										Instale o Cadena - Airbnb na sua infraestrutura. Personalize o código
+										Instale o Airbnb Host Manager na sua infraestrutura. Personalize o código
 										para suas necessidades. Sua plataforma, do seu jeito.
 									</p>
 								</CardContent>
