@@ -1,8 +1,8 @@
-# Cadena - Airbnb
+# Airbnb Host Manager
 
-![Cadena - Airbnb](public/opengraph.jpg)
+![Airbnb Host Manager](public/opengraph.jpg)
 
-Cadena - Airbnb is an open-source property management platform that helps Airbnb hosts take control of their rental business. Import your Airbnb listings, connect directly with guests, and manage your properties—all while keeping your data yours.
+Airbnb Host Manager is an open-source property management platform that helps Airbnb hosts take control of their rental business. Import your Airbnb listings, connect directly with guests, and manage your properties—all while keeping your data yours.
 
 ## Features
 
