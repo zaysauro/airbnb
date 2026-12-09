@@ -7,7 +7,7 @@ export default async function Login({searchParams}:{searchParams:Promise<{error?
  const existing = await hasUsers()
  const {error} = await searchParams
  return <main className="min-h-screen flex items-center justify-center bg-muted/30 px-4"><div className="w-full max-w-md rounded-xl border bg-background p-8 shadow-sm">
- <h1 className="text-2xl font-bold">Cadena - Airbnb</h1>
+ <h1 className="text-2xl font-bold">Airbnb Host Manager</h1>
  <p className="mt-2 text-sm text-muted-foreground">{existing ? "Acesse sua conta da imobiliária." : "Configure o primeiro administrador da imobiliária."}</p>
  {error && <p role="alert" className="mt-4 text-sm text-red-600">Verifique os dados informados. {existing ? "E-mail ou senha inválidos." : "Utilize um e-mail válido e senha de pelo menos 12 caracteres."}</p>}
  <form action={existing ? loginAction : setupAction} className="mt-6 grid gap-4">
