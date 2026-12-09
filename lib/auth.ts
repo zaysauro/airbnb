@@ -6,7 +6,7 @@ import { redirect } from "next/navigation"
 import { randomBytes, scrypt as nodeScrypt, timingSafeEqual, createHash, randomUUID } from "node:crypto"
 import { promisify } from "node:util"
 const scrypt = promisify(nodeScrypt)
-const COOKIE = "cadena_session"
+const COOKIE = "airbnb_session"
 function database() {
  const url = process.env.POSTGRES_URL
  if (!url) throw new Error("POSTGRES_URL is not configured")
